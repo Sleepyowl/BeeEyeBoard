@@ -1,4 +1,4 @@
-26725935604143597
+26746589748016685
 Audio_Module
 Reverb_BTDR-1H
 Digital Reverberation Unit, http://www.belton.co.kr/inc/downfile.php?seq=17&file=pdf (footprint from http://www.uk-electronic.de/PDF/BTDR-1.pdf)
@@ -70909,13 +70909,6 @@ module pcb
 0
 7
 7
-Modules
-Wio-SX1262 PCB Package
-
-
-0
-12
-12
 Motors
 Vybronics_VZ30C1T8219732L
 Vibration motor, 2.3-3.2V, 14000rpm, 0.7G, https://www.vybronics.com/wp-content/uploads/datasheet-files/Vybronics-VZ30C1T8219732L-datasheet.pdf
@@ -106351,6 +106344,20 @@ Varistor VF
 2
 2
 footprints
+BMD-360_UBL
+
+BMD-360-A-R 
+0
+47
+47
+footprints
+IC_RV-3032-C7-32.768KHZ-2.5PPM-TA-QC
+
+
+0
+8
+8
+footprints
 IND_DFE2016_MUR
 
 DFE201612E-2R2M=P2 
@@ -106372,6 +106379,13 @@ DFE201612E-2R2M=P2
 2
 2
 footprints
+LGA62_8X8X1_ISP1507_ISP
+
+ISP1507-AX-RS 
+0
+62
+62
+footprints
 VSSOP_42DGRR_TEX
 
 TPS62842DGRR 
@@ -106392,3 +106406,10 @@ TPS62842DGRR
 0
 9
 9
+footprints
+Wio-SX1262 PCB Package
+
+
+0
+12
+12

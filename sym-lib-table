@@ -1,5 +1,8 @@
 (sym_lib_table
   (version 7)
   (lib (name "Wio-SX1262 Schematic Package")(type "KiCad")(uri "${KIPRJMOD}/lib/Wio-SX1262 Schematic Package.kicad_sym")(options "")(descr ""))
-  (lib (name "2025-10-06_16-13-00")(type "KiCad")(uri "${KIPRJMOD}/lib/2025-10-06_16-13-00.kicad_sym")(options "")(descr ""))
+  (lib (name "TPS62842DGRR")(type "KiCad")(uri "${KIPRJMOD}/lib/TPS62842DGRR.kicad_sym")(options "")(descr ""))
+  (lib (name "DFE201612E-2R2M=P2")(type "KiCad")(uri "${KIPRJMOD}/lib/DFE201612E-2R2MP2.kicad_sym")(options "")(descr ""))
+  (lib (name "BMD-360-A-R")(type "KiCad")(uri "${KIPRJMOD}/lib/BMD-360-A-R.kicad_sym")(options "")(descr ""))
+  (lib (name "RV-3032-C7-32.768KHZ-2.5PPM-TA-QC")(type "KiCad")(uri "${KIPRJMOD}/lib/RV-3032-C7-32.768KHZ-2.5PPM-TA-QC.kicad_sym")(options "")(descr ""))
 )
