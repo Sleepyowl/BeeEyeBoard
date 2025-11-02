@@ -10389,6 +10389,18 @@
 			(justify left bottom)
 		)
 	)
+	(gr_text "+"
+		(at 56.571252 75.4634 0)
+		(layer "F.SilkS")
+		(uuid "eba433c3-54db-4ddb-b1d4-eb1df3c5d0da")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
 	(dimension
 		(type orthogonal)
 		(locked yes)
