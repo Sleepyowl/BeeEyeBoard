@@ -10231,7 +10231,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10K"
+		(property "Value" "100K"
 			(at 250.19 125.7299 0)
 			(effects
 				(font
