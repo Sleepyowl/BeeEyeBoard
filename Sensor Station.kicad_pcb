@@ -10386,7 +10386,7 @@
 		(layer "Edge.Cuts")
 		(uuid "f7c01703-0726-4bfa-97d1-1bd2bcd55520")
 	)
-	(gr_text "BeeEye v0.2/nrf"
+	(gr_text "BeeEye v0.3/nrf"
 		(at 59.0804 108.6358 0)
 		(layer "F.SilkS")
 		(uuid "87fbc450-d14a-464b-85f4-3884e4dde81e")
