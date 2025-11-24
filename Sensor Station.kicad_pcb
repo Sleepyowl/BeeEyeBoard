@@ -10399,6 +10399,19 @@
 		)
 	)
 	(gr_text "+"
+		(at 51.43 100.69 0)
+		(layer "F.SilkS")
+		(uuid "bcc248bb-7e47-4473-bd31-42f091de2c67")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.2)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "+"
 		(at 56.571252 75.4634 0)
 		(layer "F.SilkS")
 		(uuid "eba433c3-54db-4ddb-b1d4-eb1df3c5d0da")
