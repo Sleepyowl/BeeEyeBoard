@@ -5654,8 +5654,8 @@
 		(uuid "58d8a4e3-abf7-4cd7-95ab-683bbceb8981")
 	)
 	(no_connect
-		(at 49.53 147.32)
-		(uuid "7b72cbaa-e819-439d-96a5-68864677af0d")
+		(at 49.53 152.4)
+		(uuid "8e01d7e9-bb7a-412f-9d15-6d9b520a8ae0")
 	)
 	(no_connect
 		(at 95.25 116.84)
@@ -5934,6 +5934,16 @@
 			(type default)
 		)
 		(uuid "1b7471ac-7303-4bb6-8f28-e3cf66fc59d3")
+	)
+	(wire
+		(pts
+			(xy 41.91 147.32) (xy 49.53 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1b89ab76-22b7-4919-8481-5f954ce2d5f4")
 	)
 	(wire
 		(pts
@@ -6594,16 +6604,6 @@
 			(type default)
 		)
 		(uuid "69f6cd43-7be2-4af5-a2ab-79f1ee789c8f")
-	)
-	(wire
-		(pts
-			(xy 41.91 152.4) (xy 49.53 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6a9aa662-0bca-4bfa-982e-5e513422c580")
 	)
 	(wire
 		(pts
@@ -8176,7 +8176,7 @@
 		(uuid "aac475f2-2089-4850-a4e8-54ecdc229dc3")
 	)
 	(label "VSENSE"
-		(at 41.91 152.4 0)
+		(at 41.91 147.32 0)
 		(effects
 			(font
 				(size 1.27 1.27)
